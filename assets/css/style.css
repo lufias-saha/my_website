@@ -2079,3 +2079,63 @@ nav a.active {
     height: 230px;
   }
 }
+/* =========================
+   FIX RESPONSIVE NAVBAR
+========================= */
+
+/* Tampilan Laptop */
+@media (min-width: 769px) {
+  .nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .nav-button {
+    display: inline-flex;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+}
+
+/* Tampilan HP dan Tablet */
+@media (max-width: 768px) {
+  .nav-content {
+    position: relative;
+  }
+
+  .nav-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: -5.56%;
+    width: 111.12%;
+    background: #fff;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px 5%;
+    gap: 20px;
+    box-shadow: 0 10px 20px #00000014;
+    z-index: 9999;
+  }
+
+  .nav-menu.active {
+    display: flex;
+  }
+
+  .nav-menu a {
+    padding: 8px;
+  }
+
+  .nav-button {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+    position: relative;
+    z-index: 10000;
+  }
+}
